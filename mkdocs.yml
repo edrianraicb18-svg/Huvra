@@ -1,0 +1,7 @@
+site_name: Huvra
+
+theme:
+  name: material
+
+plugins:
+  - search
